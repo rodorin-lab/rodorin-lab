@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "profile_edition": "2026.12",
+  "benchmarks": [
+    {
+      "engine": "Lucebox",
+      "model": "Qwen3.5-4B Q4_K_M",
+      "hardware": "RTX 2080 Ti 11 GB",
+      "context": 8192,
+      "kv": "F16",
+      "test": "Japanese generation",
+      "tokens_per_second": 119.93,
+      "comparison_engine": "llama.cpp",
+      "comparison_tokens_per_second": 107.73
+    },
+    {
+      "engine": "Lucebox",
+      "model": "Qwen3.5-4B Q4_K_M",
+      "hardware": "RTX 2080 Ti 11 GB",
+      "context": 8192,
+      "kv": "F16",
+      "test": "Code generation",
+      "tokens_per_second": 117.49,
+      "comparison_engine": "llama.cpp",
+      "comparison_tokens_per_second": 95.57
+    },
+    {
+      "engine": "Lucebox",
+      "model": "Qwen3.5-4B Q4_K_M",
+      "hardware": "RTX 2080 Ti 11 GB",
+      "context": 8192,
+      "kv": "F16",
+      "test": "10-run mean",
+      "tokens_per_second": 90.76,
+      "comparison_engine": "llama.cpp",
+      "comparison_tokens_per_second": 79.89
+    }
+  ],
+  "note": "Owner-provided local experiment report; not independently reproduced. Peak 120.46 tokens/s from separate run. No live machine telemetry."
+}

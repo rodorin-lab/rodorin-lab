@@ -21,3 +21,8 @@ The profile workflow validates PRs and attempts a daily refresh at 03:17 UTC (12
 
 ## Rollback
 Revert the profile PR's merge commit if necessary. Previous profile assets remain in the repository.
+
+## ABYSS OVERDRIVE V4
+The portal retains the original public data and local pet save key. V4 adds five color themes, optional motion, procedural Web Audio effects (off by default), a skippable boot sequence, an SVG orbital gate with pointer parallax, a selectable Familia role map, expandable repository cards, battle-mode effects, and pet traits and evolution visuals. Decorative waveforms and network lines are not telemetry. Motion preferences and themes are local to each browser. The visitor pet is still a simulation. No external scripts or audio assets are required.
+
+New commands: `scan`, `summon nova` (or another callsign), `status all`, `warp arena` (or another sector), `open gate`, `evolve pet`, `theme abyss` (or neon, aurora, crimson, gold), `unlock secret`.

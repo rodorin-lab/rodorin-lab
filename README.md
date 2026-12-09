@@ -10,11 +10,19 @@ I build AI systems, experimental software, virtual worlds and games with an unre
 
 [AI LAB](#01--ai-lab) · [AI FAMILIA](#02--ai-familia) · [HOLOVERSE](#03--holoverse) · [GAME FORGE](#04--game-forge) · [日本語](#日本語--japanese) · [COLLABORATE](#open-a-channel)
 
-[Explore repositories](https://github.com/rodorin-lab?tab=repositories) · [Enter HOLOVERSE](https://www.facebook.com/groups/1231558456489278)
+[ENTER COMMAND OS](https://rodorin-lab.github.io/rodorin-lab/) · [Portal source](./docs/index.html) · [Explore repositories](https://github.com/rodorin-lab?tab=repositories) · [Enter HOLOVERSE](https://www.facebook.com/groups/1231558456489278)
 
 <img src="./assets/command-v2-sectors.svg" width="100%" alt="Four sectors: AI Lab, AI Familia, HoloVerse, Game Forge" />
 
 </div>
+
+## Command OS / Interactive portal
+
+**[Launch the portal](https://rodorin-lab.github.io/rodorin-lab/)** (requires GitHub Pages publishing to be enabled) · [Source](./docs/index.html)
+
+Explore the animated orbital map, public repository radar, AI Familia reports, benchmark arena, browser terminal and persistent digital-life pet. No paid APIs or machine access required.
+
+<img src="./assets/command-v2-radar.svg" width="100%" alt="Public repository radar" />
 
 ## 01 // AI LAB
 
@@ -56,6 +64,8 @@ These are research directions, not claims of completed production systems.
 
 ## 02 // AI FAMILIA
 
+<img src="./assets/command-v2-familia.svg" width="100%" alt="Seven AI Familia research roles" />
+
 A collaborative collection of AI agents and development environments. Each has a role in the workshop.
 
 | Callsign | Specialization |
@@ -68,7 +78,7 @@ A collaborative collection of AI agents and development environments. Each has a
 | **SYNCHRO** | Agent orchestration and research workflows |
 | **PIP** | Experimental development and nanoMuse workflows |
 
-The roster describes project roles, not live connectivity.
+The roster describes project roles, not live connectivity. [Public reports](./docs/agents.json) · [Dashboard refresh workflow](./.github/workflows/holoverse-profile.yml).
 
 [Synchro Cosmic Cockpit](https://github.com/rodorin-lab/synchro-cosmic-cockpit) · [Synchro Dashboard](https://github.com/rodorin-lab/synchro-dashboard) · [Guardian Shell](https://github.com/rodorin-lab/guardian-shell)
 

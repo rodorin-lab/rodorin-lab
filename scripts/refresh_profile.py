@@ -12,7 +12,7 @@ import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 OWNER = "rodorin-lab"
-API = "https://api.github.com/users/" + OWNER + "/repos?type=owner&sort=pushed&per_page=8"
+API = "https://api.github.com/users/" + OWNER + "/repos?type=owner&sort=pushed&per_page=15"
 def esc(value):
     return html.escape(str(value), quote=True)
 
@@ -31,7 +31,7 @@ def frame(height, title, subtitle, body):
 
 def radar_svg(repos):
     cards = []
-    public = [r for r in repos if r.get("private") is False and r.get("owner", {}).get("login") == OWNER]
+    public = [r for r in repos if r.get("private") is False and r.get("owner", {}).get("login") == OWNER and r.get("name") != OWNER]
     for i, r in enumerate(public[:8]):
         x, y = 30 + (i % 2) * 535, 84 + (i // 2) * 60
         name = esc(r["name"][:44])
@@ -42,7 +42,7 @@ def radar_svg(repos):
                      f'<text x="{x+27}" y="{y+37}" font-size="11" fill="#a4b6d0">{metadata}</text>')
     if not cards:
         raise ValueError("No public owned repositories; retaining previous radar")
-    return frame(350, "NEURAL RADAR / PUBLIC PROJECTS", "GitHub API / sorted by latest push / public repositories only", "".join(cards))
+    return frame(350, "NEURAL RADAR / PUBLIC PROJECTS", "GitHub API / latest push / profile repository excluded", "".join(cards))
 
 def familia_svg(data):
     cards = []

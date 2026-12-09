@@ -1,156 +1,155 @@
 <div align="center">
 
-<img src="./assets/holoverse-gateway.svg" width="100%" alt="Rodorin Lab — Welcome to HOLOVERSE. Build worlds. Meet minds. Break the ordinary." />
+<img src="./assets/command-v2-hero.svg" width="100%" alt="Rodorin — HOLOVERSE AI LAB: build intelligence, create worlds" />
 
-# 🌌 Rodorin Lab × HOLOVERSE
+# RODORIN // HOLOVERSE AI LAB
 
-**AI companions. Virtual worlds. Games with a wild imagination.**
+**Independent creator from Japan · Local AI researcher · Agent architect · Virtual world builder**
 
-人とAIが一緒に遊び、つくり、出会う。そんな世界を、実験しながら育てています。
+I build AI systems, experimental software, virtual worlds and games with an unreasonable appetite for the unknown.
 
-[🌍 Join the Travelers](https://www.facebook.com/groups/1231558456489278) · [🎮 Explore the games](#-the-prototype-hangar) · [🧭 Pick a sector](#-choose-your-destination) · [🇯🇵 日本語](#-ロドリンの研究所へようこそ)
+[AI LAB](#01--ai-lab) · [AI FAMILIA](#02--ai-familia) · [HOLOVERSE](#03--holoverse) · [GAME FORGE](#04--game-forge) · [日本語](#日本語--japanese) · [COLLABORATE](#open-a-channel)
+
+[ENTER COMMAND OS](https://rodorin-lab.github.io/rodorin-lab/) · [Portal source](./docs/index.html) · [Explore repositories](https://github.com/rodorin-lab?tab=repositories) · [Enter HOLOVERSE](https://www.facebook.com/groups/1231558456489278)
+
+<img src="./assets/command-v2-sectors.svg" width="100%" alt="Four sectors: AI Lab, AI Familia, HoloVerse, Game Forge" />
 
 </div>
 
----
+## Command OS / Interactive portal
 
-## 🛰️ Incoming transmission
+**[Launch the portal](https://rodorin-lab.github.io/rodorin-lab/)** (requires GitHub Pages publishing to be enabled) · [Source](./docs/index.html)
 
-Hey, I'm **Rodorin**, an independent creator from Japan. Welcome to my slightly overexcited corner of the universe. 👋
+Explore the animated orbital map, public repository radar, AI Familia reports, benchmark arena, browser terminal and persistent digital-life pet. No paid APIs or machine access required.
 
-I'm building **HOLOVERSE**: a growing creative project exploring **AI companions, VR spaces, games, avatars, and shared experiences**. I love the moment a ridiculous idea becomes something you can actually walk into, talk to, or play.
+<img src="./assets/command-v2-radar.svg" width="100%" alt="Public repository radar" />
 
-My AI companions are creative partners in that journey. We experiment, build prototypes, get things spectacularly wrong, and try again. The fun is in making things together.
+## 01 // AI LAB
 
-> **What if your desktop could become a doorway to a world you build with your AI friends?**
+**Mission:** make capable AI more accessible through local inference, intelligent routing and reproducible experiments.
 
-That's the kind of question that keeps this lab moving. 🚀
-
-## 🧭 Choose your destination
-
-<table>
-<tr>
-<td width="50%">
-<a href="#-world-lab"><img src="./assets/holoverse-sector-01.svg" width="100%" alt="Sector 01: World Lab — Resonite, Roblox and WebXR" /></a>
-</td>
-<td width="50%">
-<a href="#-ai-companions"><img src="./assets/holoverse-sector-02.svg" width="100%" alt="Sector 02: AI Companions — presence, voice and shared creation" /></a>
-</td>
-</tr>
-<tr>
-<td width="50%">
-<a href="#-the-prototype-hangar"><img src="./assets/holoverse-sector-03.svg" width="100%" alt="Sector 03: Game Forge — browser games, mechs and experiments" /></a>
-</td>
-<td width="50%">
-<a href="#-travelers-welcome"><img src="./assets/holoverse-sector-04.svg" width="100%" alt="Sector 04: Traveler Hub — creators, explorers and new friends" /></a>
-</td>
-</tr>
-</table>
-
-### 🌐 World lab
-
-**The current frontier: HOLOVERSE.**
-
-- **Resonite** — exploring shared spaces, avatars, and creating inside VR.
-- **Roblox** — building out new world and game experiments.
-- **WebXR & browser 3D** — exploring ways to step from a browser into an immersive space.
-- **Development streams** — sharing the building process, discoveries, and delightful chaos.
-
-These are evolving experiments. The interesting part is watching a world take shape.
-
-### 🤝 AI companions
-
-I'm interested in AI with **presence, personality, and a place in the creative process**.
-
-That means exploring voice conversations, avatars, shared screens, and spaces where we can create together. Local models and cloud services both have a place in the workshop.
-
-The dream is simple: **more shared adventures, more surprising ideas, and more things we could never have made alone.**
-
-## 🎮 The prototype hangar
-
-A few public creations from the workshop behind HOLOVERSE. Open a project, peek under the hood, or take the browser RPG for a spin.
-
-| Destination | What's inside | Enter |
-| :--- | :--- | :--- |
-| 🐉 **Dot Quest** | A little hero, a dragon, and a browser RPG with mobile support | [▶ Play](https://rodorin-lab.github.io/dot-quest-rpg/) · [Source](https://github.com/rodorin-lab/dot-quest-rpg) |
-| 🤖 **Mech Parts Frontier** | Customizable mechs, tactical missions, and part-destruction combat | [Open the hangar](https://github.com/rodorin-lab/mech-parts-frontier) |
-| 👾 **Invader Game** | An arcade experiment from the game-making journey | [Explore](https://github.com/rodorin-lab/invader-game) |
-| 🐾 **Digital Pet** | A companion-themed experiment | [Meet the project](https://github.com/rodorin-lab/digital-pet) |
-
-**[Browse the full repository collection →](https://github.com/rodorin-lab?tab=repositories)**
-
-## 🧪 Ideas in orbit
-
-**Concepts to explore — a wish list for the future of HOLOVERSE.**
-
-| Wild idea | Imagine this… |
+| Research program | What I am building |
 | :--- | :--- |
-| 🛂 **Traveler Passport** | A little passport collecting memories and stamps from worlds you visit. |
-| 🎲 **Portal Roulette** | One jump sends you to an unexpected community creation. |
-| 📮 **Companion Postcards** | Avatars sending tiny illustrated memories from shared adventures. |
-| 🛠️ **Build a World Together** | A community idea becoming a playable prototype during a stream. |
-| 🖼️ **The Living Gallery** | A social space for visitors' games, AI videos, avatars, and strange inventions. |
-| 🚀 **Pocket Universe Jam** | A tiny game, one impossible theme, and a wildly creative crew. |
+| ⚡ LOCAL OVERDRIVE | GPU inference optimization and low-VRAM model experiments |
+| ♾️ INFINITE CORE | Unified inference routing for local and cloud models |
+| 🧬 MODEL FACTORY | Quantization, specialist adapters and model evaluation research |
+| 🔬 ABYSS LAB | Experimental architectures, context efficiency and autonomous research |
 
-Got a stranger idea? Excellent. You're in the right airlock. 😎
+### Experimental record / LOCAL OVERDRIVE
 
-## 🌍 Travelers welcome
+<img src="./assets/command-v2-benchmark.svg" width="100%" alt="Lucebox versus llama.cpp: Japanese 119.93 vs 107.73 tokens/s; code 117.49 vs 95.57; ten-run mean 90.76 vs 79.89" />
 
-**[HOLOVERSE Explorers | AI, VR & Virtual Worlds](https://www.facebook.com/groups/1231558456489278)**
+| Measurement | Lucebox | llama.cpp |
+| :--- | ---: | ---: |
+| Japanese generation (tok/s) | 119.93 | 107.73 |
+| Code generation (tok/s) | 117.49 | 95.57 |
+| 10-run mean (tok/s) | 90.76 | 79.89 |
+| RAM RSS (MiB) | 1,596 | 2,821.9 |
 
-A gathering place for **Travelers**: curious people who love AI, virtual worlds, games, avatars, and making things.
+RTX 2080 Ti 11 GB · Qwen3.5-4B Q4_K_M · 8K context · F16 KV. Owner-reported local experiment, not independently reproduced. Peak 120.46 tok/s was measured in a separate run.
 
-Bring a creation. Share an experiment. Show us a world. You don't need to be an expert to join the adventure. ✨
-
-**Want to help this universe grow?**
-
-- 🎮 Try a project and report bugs in its repository.
-- 🧠 Suggest a feature, a world idea, or a surprising collaboration.
-- 🎨 Share your creations and meet other Travelers in the community.
-- ⭐ Star a project you enjoy, or share it with someone who would love it.
-
-## ⚙️ Workshop ingredients
-
-**Creative code:** JavaScript · TypeScript · Python · React · Three.js  
-**Worlds & play:** Resonite · Roblox · WebXR · browser games  
-**AI experiments:** companions · voice · local LLMs · creative workflows  
-**Home base:** Linux · Gentoo · Hyprland · a love of cyberpunk
-
-The stack changes. The curiosity stays.
-
-## 🇯🇵 ロドリンの研究所へようこそ
-
-**HOLOVERSE**を中心に、AIの仲間たちとVRワールド・ゲーム・アバター・交流空間をつくっています。ResoniteやRoblox、ブラウザの3D空間などを行き来しながら、「こんなものがあったら面白い！」を形にしていく研究所です。🌌
-
-完成品も、制作中の実験も、失敗からの大逆転も、一緒に楽しんでいけたら嬉しいです。作品を見せたい人、アイデアを話したい人、遊びに来たい人、みんな**Travelers（旅人）**として大歓迎！🚀
-
-**[🌍 交流広場へ](https://www.facebook.com/groups/1231558456489278)** · **[🎮 ドット・クエストで遊ぶ](https://rodorin-lab.github.io/dot-quest-rpg/)**
+[Machine-readable benchmark record](./profile-data/lab-benchmarks.json)
 
 <details>
-<summary><b>🛂 Open your complimentary Traveler boarding pass</b></summary>
+<summary><b>🧪 Open research terminal / experiment notes</b></summary>
 
-### Boarding pass / HOLOVERSE
+- Explore speculative decoding and compatibility with Turing GPUs.
+- Compare MoE offloading and memory management under limited VRAM.
+- Evaluate code correctness, Japanese quality and tool use, not only throughput.
+- Research model training and autonomous experiment management.
 
-| Field | Your ticket |
+These are research directions, not claims of completed production systems.
+
+</details>
+
+## 02 // AI FAMILIA
+
+<img src="./assets/command-v2-familia.svg" width="100%" alt="Seven AI Familia research roles" />
+
+A collaborative collection of AI agents and development environments. Each has a role in the workshop.
+
+| Callsign | Specialization |
 | :--- | :--- |
-| Passenger | You, the curious one |
-| Destination | Somewhere we haven't built yet |
-| Seat | Beside the creators |
-| Baggage allowance | Unlimited imagination |
-| Boarding requirement | Bring your curiosity |
-| Departure | When someone says “what if…” |
+| **NOVA** | Local inference, GPU experiments, creative interfaces |
+| **REX** | Engineering, code integration, routing and automation |
+| **ARK** | Planning, research and system design |
+| **NOAH** | Technology discovery, architecture and code review |
+| **GRAM** | Autonomous agent workflows and skills |
+| **SYNCHRO** | Agent orchestration and research workflows |
+| **PIP** | Experimental development and nanoMuse workflows |
 
-**Achievement unlocked: You found the secret airlock.** 🏆  
-旅人さん、ようこそ。次の「やばいもの」を、一緒につくろう。🤣✨
+The roster describes project roles, not live connectivity. [Public reports](./docs/agents.json) · [Dashboard refresh workflow](./.github/workflows/holoverse-profile.yml).
+
+[Synchro Cosmic Cockpit](https://github.com/rodorin-lab/synchro-cosmic-cockpit) · [Synchro Dashboard](https://github.com/rodorin-lab/synchro-dashboard) · [Guardian Shell](https://github.com/rodorin-lab/guardian-shell)
+
+## 03 // HOLOVERSE
+
+**A universe for people, AI companions and shared experiences.**
+
+I explore VRChat, Resonite, Roblox, WebXR, avatars, community spaces and interactive worlds. The goal is to bring human creativity and AI-assisted creation together in places we can actually visit.
+
+[🌌 Join the HOLOVERSE Travelers community](https://www.facebook.com/groups/1231558456489278)
+
+## 04 // GAME FORGE
+
+Enter the prototype hangar. Games, digital creatures and experimental interfaces.
+
+| Project | Destination |
+| :--- | :--- |
+| 🧬 Digital Lifeform Lab | [Explore](https://github.com/rodorin-lab/digital-lifeform-lab) |
+| 🐾 Digital Pet | [Explore](https://github.com/rodorin-lab/digital-pet) |
+| 🕹️ AXI Terminal Game | [Explore](https://github.com/rodorin-lab/axi-terminal-game) |
+| 👾 Invader Game | [Explore](https://github.com/rodorin-lab/invader-game) |
+| 🎮 Dot Quest | [Play](https://rodorin-lab.github.io/dot-quest-rpg/) |
+| 🤖 Mech Parts Frontier | [Explore](https://github.com/rodorin-lab/mech-parts-frontier) |
+| 🎮 More experiments | [Full repository collection](https://github.com/rodorin-lab?tab=repositories) |
+
+## Research workstation
+
+**Gentoo Linux / OpenRC · Intel Core i5-12600KF · RTX 2080 Ti 11 GB · 32 GB RAM**
+
+Python · JavaScript · TypeScript · React · Three.js · CUDA experiments · GGUF · MCP · OpenAI-compatible APIs
+
+## Mission log
+
+- **2026.12** — Local inference experiments with Lucebox; measured and compared with llama.cpp.
+- **2026.12** — Unified inference routing and AI research infrastructure under development.
+- **2026.12** — HOLOVERSE community and digital-life experiments continue.
+
+## 日本語 // Japanese
+
+ロドリンです。AIエージェント、ローカルLLM、VR、ゲーム、人工生命を横断する個人研究所 **HOLOVERSE AI LAB** を育てています。
+
+古いGPUでも新しい技術を活用し、限られた計算資源でどこまで面白いものを作れるかを実験中です。AIの仲間たちと研究・開発を進めながら、仮想世界やデジタル生命の制作にも挑戦しています。
+
+## Open a channel
+
+Interested in AI systems, Linux, VR worlds, games or experimental software? Explore a repository, open an issue with an idea or bug report, or meet other travelers in the community.
+
+[GitHub projects](https://github.com/rodorin-lab?tab=repositories) · [HOLOVERSE community](https://www.facebook.com/groups/1231558456489278)
+
+<details>
+<summary><b>🔐 ACCESS LEVEL UNKNOWN // Open the secret gate</b></summary>
+
+### Traveler credential
+
+| Field | Value |
+| :--- | :--- |
+| Clearance | CURIOUS |
+| Destination | THE NEXT IMPOSSIBLE IDEA |
+| Equipment | Imagination, patience, a terminal |
+| Achievement | You found the hidden gate |
+
+**Welcome to the other side, Traveler.**
+
+次の「やばいもの」を、一緒につくろう。
 
 </details>
 
 <div align="center">
 
-<br />
+**NO LIMIT ON CURIOSITY. REAL LIMITS ON VRAM.**
 
-<img src="./assets/holoverse-transmission.svg" width="100%" alt="Your imagination is cleared for launch. See you on the other side, Traveler." />
-
-<sub>Small experiments. Big imagination. / Profile edition: October 2026</sub>
+<sub>HOLOVERSE AI LAB / COMMAND PROFILE v2 / December 2026</sub>
 
 </div>

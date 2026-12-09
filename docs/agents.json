@@ -1,0 +1,41 @@
+{
+  "updated": "2026-12-09",
+  "note": "Public curated roles and research reports; not live telemetry.",
+  "agents": [
+    [
+      "NOVA",
+      "GPU / inference",
+      "Reported Lucebox peak 120.46 tok/s on Qwen3.5-4B; separate run."
+    ],
+    [
+      "REX",
+      "Engineering",
+      "Unified routing and system integration research."
+    ],
+    [
+      "ARK",
+      "Design",
+      "Research planning and architecture."
+    ],
+    [
+      "NOAH",
+      "Research",
+      "Command profile and public portal development."
+    ],
+    [
+      "GRAM",
+      "Agent workflows",
+      "Autonomous workflow and skill research."
+    ],
+    [
+      "SYNCHRO",
+      "Orchestration",
+      "Agent cockpit and research workflow projects."
+    ],
+    [
+      "PIP",
+      "Experimental development",
+      "nanoMuse workflow research."
+    ]
+  ]
+}

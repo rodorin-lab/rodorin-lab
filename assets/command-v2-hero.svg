@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+<title id="title">RODORIN // HOLOVERSE AI LAB</title><desc id="desc">Cyberpunk research command center, local intelligence, autonomous agents and virtual worlds.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#030611"/><stop offset=".54" stop-color="#0c142a"/><stop offset="1" stop-color="#160b26"/></linearGradient>
+ <linearGradient id="edge"><stop stop-color="#24f4e7"/><stop offset=".5" stop-color="#5a68f8"/><stop offset="1" stop-color="#ff4bc0"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#6c38e5" stop-opacity=".3"/><stop offset="1" stop-color="#060b18" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#7b9cc7" stroke-opacity=".1"/></pattern>
+ <filter id="halo" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <style>text{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.orbit{transform-origin:968px 211px;animation:spin 30s linear infinite}.orbit2{transform-origin:968px 211px;animation:spin 18s linear infinite reverse}.pulse{animation:pulse 4s ease-in-out infinite}@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{50%{opacity:.4}}@media(prefers-reduced-motion:reduce){.orbit,.orbit2,.pulse{animation:none}}</style>
+</defs>
+<rect x="1" y="1" width="1198" height="428" rx="24" fill="url(#bg)" stroke="#34456c" stroke-width="2"/>
+<rect x="2" y="2" width="1196" height="426" rx="23" fill="url(#grid)"/><ellipse cx="967" cy="210" rx="265" ry="240" fill="url(#glow)"/>
+<path d="M25 90V26H210M990 26h185v64M25 340v64h185m780 0h185v-64" fill="none" stroke="url(#edge)" stroke-width="3"/>
+<path d="M50 67h620m-620 295h610" stroke="#2c4165"/><path d="M50 67h160m-160 295h220" stroke="#24f4e7" stroke-width="2"/>
+<circle cx="57" cy="47" r="4" fill="#24f4e7" class="pulse"/><text x="71" y="52" fill="#9deee9" font-size="13" letter-spacing="2">RODORIN-LAB / FIELD TERMINAL 002</text>
+<text x="53" y="119" font-size="14" letter-spacing="4" fill="#f389dc">INDEPENDENT RESEARCH // JAPAN</text>
+<text x="50" y="187" font-size="73" font-weight="900" letter-spacing="-4" fill="#f4f8ff">RODORIN</text>
+<text x="53" y="239" font-size="36" font-weight="800" letter-spacing="1" fill="url(#edge)">HOLOVERSE AI LAB</text>
+<text x="55" y="278" fill="#c9d9ee" font-size="17">BUILD INTELLIGENCE. CREATE WORLDS.</text>
+<text x="55" y="305" fill="#9caecc" font-size="15">BREAK THE ORDINARY / KEEP EXPLORING</text>
+<g font-size="12" font-weight="700"><rect x="54" y="324" width="150" height="25" rx="5" fill="#123a42" stroke="#22e8dc" stroke-opacity=".5"/><text x="129" y="341" text-anchor="middle" fill="#a5fff7">LOCAL AI FORGE</text><rect x="216" y="324" width="154" height="25" rx="5" fill="#20294e" stroke="#8896ff" stroke-opacity=".5"/><text x="293" y="341" text-anchor="middle" fill="#dce0ff">AGENT NETWORK</text><rect x="382" y="324" width="151" height="25" rx="5" fill="#391837" stroke="#ff71c4" stroke-opacity=".5"/><text x="457" y="341" text-anchor="middle" fill="#ffb8e9">VIRTUAL WORLDS</text></g>
+<g fill="none" stroke="#38506f"><circle cx="968" cy="211" r="148"/><circle cx="968" cy="211" r="118"/><path d="M790 211h356M968 37v348" stroke-dasharray="3 8"/></g>
+<g class="orbit" fill="none" stroke="#32f8e5" stroke-width="2"><circle cx="968" cy="211" r="136" stroke-dasharray="84 21 12 33 49 18"/><circle cx="968" cy="75" r="6" fill="#32f8e5" filter="url(#halo)"/><path d="M846 150l-8-4m252 126 8 4"/></g>
+<g class="orbit2" fill="none" stroke="#f663c9" stroke-width="2"><circle cx="968" cy="211" r="105" stroke-dasharray="20 17 3 14 61 22"/><circle cx="1073" cy="211" r="5" fill="#f663c9"/></g>
+<path d="M968 139l62 36v72l-62 36-62-36v-72Z" fill="#111a35" stroke="url(#edge)" stroke-width="2"/><path d="M968 139v144m-62-108 124 72m0-72-124 72" stroke="#5560a5" fill="none" opacity=".6"/>
+<circle cx="968" cy="211" r="41" fill="#151a35" stroke="#c38cff" stroke-width="2" filter="url(#halo)"/><text x="968" y="229" fill="#e1c4ff" text-anchor="middle" font-size="57">∞</text>
+<g fill="#86a9c9" font-size="11"><text x="781" y="51">GATE // 01</text><text x="1128" y="390" text-anchor="end">RESEARCH / CREATE / ITERATE</text><text x="54" y="389">PUBLIC PROFILE  /  EDITION 2026.12</text></g>
+</svg>

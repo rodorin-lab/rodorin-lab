@@ -97,6 +97,10 @@ def check():
     assert scripts
     for script in scripts:
         subprocess.run(["node", "--check"], input=script, text=True, check=True)
+    for script_path in (ROOT / "docs").glob("*.js"):
+        subprocess.run(["node", "--check", str(script_path)], check=True)
+    for path in re.findall(r'(?:src|href)="([^":/#]+\.(?:js|css))"', page):
+        assert (ROOT / "docs" / path).is_file(), path
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     for path in re.findall(r'(?:src="|\]\()\./([^"\)]+)', readme):
         assert (ROOT / path).is_file(), path
